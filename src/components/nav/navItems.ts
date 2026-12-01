@@ -17,8 +17,8 @@ export function getNavItems(tours: Tour[]) {
     //   })),
     //   tailoredMade: { href: "/tailored-walks", label: "Tailored made" },
     // },
-    { href: "/travel-assistant", label: "Travel Assistant" },
-    { href: "/about", label: "About" },
+    // { href: "/travel-assistant", label: "Travel Assistant" },
+    // { href: "/about", label: "About" },
     // { href: "/faq", label: "FAQ" },
     // { href: "/about/#seoulphotoworkshops", label: "Photography Workshops" },
   ];

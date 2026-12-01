@@ -64,10 +64,10 @@ const TravelAssistant = () => {
         </div>
         <div className="flex justify-center self-center mt-6 w-full lg:w-md">
           <a
-            href="/travel-assistant"
+            href="mailto:contact@jitsejager.com"
             className="flex justify-center w-full bg-accent-orange-23 px-14 py-4 rounded-full text-natural-light font-semibold"
           >
-            Walk me through your plans
+            Contact me
           </a>
         </div>
       </div>
